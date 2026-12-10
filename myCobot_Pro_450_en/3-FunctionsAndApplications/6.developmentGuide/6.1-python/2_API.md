@@ -12,7 +12,9 @@ Before using the Python API, please ensure that the following hardware and envir
 
 - **Software and Environment**
   - Python 3.6 or later installed
-  - The `pymycobot` library installed (using the `pip install pymycobot` terminal command)
+  - The `pymycobot` library must be installed, with a version of 4.0.8 or higher (you can install or upgrade it using `pip install -U pymycobot`).
+  - The main controller firmware version must be 2.0 or higher.
+  - If you are using the myGripper F100 force-controlled gripper, you must set the communication mode to "Modbus" via the small screen on the gripper itself before use; otherwise, it cannot be controlled properly. For instructions on how to configure this, please refer to [Gripper Screen Control](https://docs.elephantrobotics.com/docs/myGripper-F100-cn/5-BasicApplication/5.1.html).
   - Ensure that the MyCobot Pro 450 is properly powered on and in standby mode.
   - **Note**: The Pro 450 server automatically starts upon powering on; no manual operation is required.
 
@@ -80,6 +82,18 @@ print(mc.get_angles())
 
 - **function：** Read end correction version number
 - **Return value：** end correction version 
+
+#### `get_machine_version()`
+
+- **Applicable Firmware:** Main controller version 2.0 or higher.
+- **Function:** Directly reads the structural version. This can be performed as long as the main controller remains responsive, even if it reports communication errors or machine malfunctions.
+- **Return Value:** `1` indicates the legacy structure (version 1.0; the default value when unconfigured); `2` indicates the current structure (version 2.0). A return value of `-1` indicates that the main controller firmware is below version 2.0, the version cannot be determined, the controller is unresponsive, or the response packet is invalid. Upon a successful read, the J5 limit for the current instance is updated.
+
+#### `set_machine_version(version)`
+
+- **Applicable Firmware:** Main controller version 2.0 or higher.
+- **Parameters:** Input an integer—`1` or `2`—to select the structure that matches the actual machine.
+- **Return Value:** If the structure is changed, the function returns the newly set value (`1` or `2`) and updates the J5 limit for the current instance. If the structure is set to the same value already in use, it returns `0`, and the J5 limit for the current instance remains unchanged. A return value of `-1` indicates that the main controller firmware is below version 2.0, the version cannot be determined, the controller is unresponsive, or the response packet is invalid.
 
 ### 2. Overall Status
 
@@ -309,7 +323,7 @@ print(mc.get_angles())
     | 2 | -125 ~ 125 |
     | 3 | -154 ~ 154 |
     | 4 | -162 ~ 162 |
-    | 5 | -162 ~ 162 |
+    | 5 | -252 ~ 72 |
     | 6 | -165 ~ 165 |
 
   - `speed`：the speed and range of the robotic arm's movement 1~100
