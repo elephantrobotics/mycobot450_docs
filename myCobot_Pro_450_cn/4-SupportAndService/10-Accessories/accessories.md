@@ -15,7 +15,7 @@
 - [自适应夹爪](./10.3-AdaptiveGripper.md)<br>
 
 ## 吸泵<br>
-- [独头吸泵](./10.6-SingleSuctionPump.md)<br>
+- [独头吸泵](./10.10-SingleSuctionPump.md)<br>
 
 - [模块化吸盘](./10.7-ModuleSuctionCup.md)<br>
 
@@ -27,7 +27,9 @@
 ## 其余功能类配件
 - [摄像头法兰](./10.8-CameraModulePro.md)<br>
 
-- [3D相机](./10.5-3DCamera.md)<br>
+- [3D相机-GMIN2](./10.5-3DCameraGMIN2.md)<br>
+
+- [3D相机-RSD](./10.6-3DCameraRSD.md)<br>
 
 ---
 

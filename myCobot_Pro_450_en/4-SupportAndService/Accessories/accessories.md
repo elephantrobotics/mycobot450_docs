@@ -15,7 +15,7 @@ In order to meet the needs of customers in different scenarios, we have designed
 - [Adaptive Gripper](flexible_gripper_2.md)<br>
 
 ## Suction Pumps<br>
-- [Single Suction Pump](pump.md)<br>
+- [Single Suction Pump](./10.10-SingleSuctionPump.md)<br>
 
 - [Vacuum Suction Cups](doublepump.md)<br>
 
@@ -27,7 +27,9 @@ In order to meet the needs of customers in different scenarios, we have designed
 ## Other functional accessories
 - [Camera Module Pro](Robothand.md)<br>
 
-- [3D Camera](USBcamera.md)<br>
+- [3D Camera-GMIN2](./10.5-3DCameraGMIN2.md)<br>
+
+- [3D Camera-RSD](./10.6-3DCameraRSD.md)<br>
 
 ---
 
