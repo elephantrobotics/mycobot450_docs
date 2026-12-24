@@ -11,10 +11,13 @@
 - [5.3 myStudio Pro 介绍](./5.3-myStudioPro/README.md)<br>
 本部分介绍了myStudio Pro 是一款集多功能于一体的机器人编程控制软件，为用户提供可视化编程交互、快捷移动控制、拖动教学、机器人状态查询与配置等一站式解决方案。软件内主要集成四大功能模块：myBlockly、快速移动、资源链接、设置覆盖从编程到调试、从学习到部署的全流程需求。
 
-- [5.4 系统更新说明](./5.4-SystemUpdate.md)<br>
+- [5.4 myStudio 介绍](./5.4-myStudio/README.md)<br>
+本部分介绍 myStudio App 控制软件。该软件提供可视化的机械臂控制，支持角度运动与坐标运动两种控制方式，便于直观地操作和监控机械臂。软件主要集成三大功能模块：调试面板、资源中心、配置中心。
+
+- [5.5 系统更新说明](./5.5-SystemUpdate.md)<br>
 本部分详细介绍了为 Pro450 机械臂烧录/更新系统镜像的完整流程。核心操作是通过 PC 端的专用工具（RKDevTool）将新的系统镜像文件写入设备主控。
 
-- [5.5 零位校准](./5.5-set_joint_zero.md)<br>
+- [5.6 零位校准](./5.6-set_joint_zero.md)<br>
 本部分介绍了使用Python API接口对机械臂关节进行零位校准。适用于烧录系统镜像之后以及关节零位出现偏差时。
 
 [← 上一章](../../2-BasicSettings/4-FirstInstallAndUse/4.3-PowerOnDetectionGuide.md) | [下一章 →](./5.1-SystemInstructions)
